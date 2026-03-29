@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abo-Eisa Event</title>
+    <link rel="stylesheet" href="style.css">
+
+</head>
+
+<body>
+    <header>
+        <div class="container">
+            <div class="logo">
+                <h1>Abo Eisa<span> Event</span></h1>
+
+            </div>
+            <nav>
+                <ul class="Navigation">
+                    <li><a href="#about"> About</a></li>
+                    <li><a href="#schedule">Schedule</a></li>
+                    <li><a href="#speakers">Speakers</a></li>
+                    <li><a href="#register">Register</a></li>
+                </ul>
+
+            </nav>
+        </div>
+    </header>
+
+    <section id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h2>Join us in our Event </h2>
+                <p>Learn,ask and be one of our team in <span> ABOEISA </span>family ,</p>
+                <p class="event-date">Feb 18 - 2026 , Cairo - Egypt . </p>
+                <a href="#register" class="button">Register Now</a>
+
+            </div>
+
+        </div>
+    </section>
+    <section id="about">
+        <div class="container">
+            <h2 class="section-title">About the Event </h2>
+            <div class="about-content">
+                <div class="paragraphs">
+                    <p> Our Event is very important , we will discuss some exciting notes in world of technology with
+                        masters of field .</p>
+                    <p> Try to be with us in our event we are waiting you.</p>
+                </div>
+                <div class="event-details">
+                    <div class="detail">
+                        <h3> Date & Time</h3>
+                        <p>Feb 18 - 2026 </p>
+                        <p>From 9:30 Am to 12:00 Pm</p>
+                    </div>
+                    <div class="detail">
+                        <h3> Location</h3>
+                        <p>Talaat Harb St.</p>
+                        <p>Cairo , Egypt</p>
+                    </div>
+                    <div class="detail">
+                        <h3> Ticket price</h3>
+                        <p>Regular : 200 LE</p>
+                        <p>VIP : 500 LE</p>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+
+    </section>
+    <section id="schedule">
+        <div class="container">
+            <h2 class="section-title"> Event schedule</h2>
+            <div class="Day">
+                <h3>Day 18 Feb 2026</h3>
+                <table class="schedule-table">
+                    <tr>
+                        <th>Time</th>
+                        <th>Session</th>
+                        <th>Speaker</th>
+                        <th>Room</th>
+                    </tr>
+                    <tr>
+                        <td>9:30 Am</td>
+                        <td>Registration</td>
+                        <td>---</td>
+                        <td>Main hall</td>
+                    </tr>
+                    <tr>
+                        <td>10:00 Am</td>
+                        <td>Introduction to Web developement</td>
+                        <td>ElZero</td>
+                        <td>Room A1</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 Am</td>
+                        <td>How to build a secure system</td>
+                        <td>CodeZilla</td>
+                        <td>Room A2</td>
+                    </tr>
+                    <tr>
+                        <td>12:00 Am</td>
+                        <td>Outro</td>
+                        <td>Abo-Eisa</td>
+                        <td>Main hall</td>
+                    </tr>
+                </table>
+            </div>
+            <div class="Day">
+                <h3>Day 19 Feb 2026</h3>
+                <table class="schedule-table">
+                    <tr>
+                        <th>Time</th>
+                        <th>Session</th>
+                        <th>Speaker</th>
+                        <th>Room</th>
+                    </tr>
+                    <tr>
+                        <td>9:30 Am</td>
+                        <td>First Project</td>
+                        <td>Ahmed Fathy</td>
+                        <td>Main hall</td>
+                    </tr>
+                    <tr>
+                        <td>11:00 Am</td>
+                        <td>Second project</td>
+                        <td>Ghareeb El-Shekh</td>
+                        <td>Room B1</td>
+                    </tr>
+                </table>
+            </div>
+        </div>
+    </section>
+    <section id="register">
+        <div class="container">
+            <h2 class="section-title"> Regiser Now </h2>
+            <div class="form">
+                <form id="registration-form">
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="full-name" required>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" required>
+
+                    </div>
+                    <div class="form-group">
+                        <label for="phone">Phone</label>
+                        <input type="tel" id="phone" name="phone">
+
+                    </div>
+                    <div class="form-group">
+                        <label for="company">Company / Organization</label>
+                        <input type="text" id="company" name="company">
+
+                    </div>
+                    <div class="form-group">
+                        <select required name="ticket-type">
+                            <option value="">Select type of Ticket</option>
+                            <option value="VIP"> VIP ticket </option>
+                            <option value="Regular"> Regular ticket </option>
+                            <option value="Special"> Special ticket </option>
+                        </select>
+                    </div>
+                    <div class="form-checkbox">
+                        <label id="title"> Choose one or more Event</label>
+                        <div class="checkbox">
+                            <input id="session-one" name="session-one" type="checkbox"
+                                value="Introduction to Web developement">
+                            <label for="session-one">Introduction to Web developement</label>
+                        </div>
+                        <div class="checkbox">
+                            <input id="session-two" name="session-two" type="checkbox"
+                                value="How to build a secure system">
+                            <label for="session-two">How to build a secure system</label>
+                        </div>
+                        <div class="checkbox">
+                            <input id="session-three" name="session-three" type="checkbox" value="First Project">
+                            <label for="session-three">First Project</label>
+                        </div>
+                        <div class="checkbox">
+                            <input id="session-four" name="session-four" type="checkbox" value="Second project">
+                            <label for="session-four">Second project</label>
+                        </div>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Notes</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+
+                    </div>
+                    <button type="submit" class="button">Register</button>
+                </form>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="container">
+            <div class="footerContent">
+                <div class="footerLogo">
+                    <h3>Abo-Eisa<span> Event</span></h3>
+                    <p>Learn, Contact and Engoy </p>
+                </div>
+                <div class="footerLinks">
+                    <h4> Quick Links</h4>
+                    <ul>
+                        <li><a href="#about"> About</a></li>
+                        <li><a href="#schedule">Schedule</a></li>
+                        <li><a href="#register">Register</a></li>
+                    </ul>
+                </div>
+                <div class="footerContacts">
+                    <h4>Contact Us</h4>
+                    <p>Email: info@codezillaworkshop.com </p>
+                    <p>Phone: (123) 456-7890</p>
+                    <div class="Social-Media">
+                        <a href="#">FB</a>
+                        <a href="#">TW</a>
+                        <a href="#">IG</a>
+                        <a href="#">LI</a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="footerBottom">
+                <p>&copy; 2026 <span>Abo-Eisa</span> Work Shop , All rigthts reserved</p>
+            </div>
+
+        </div>
+
+    </footer>
+</body>
+
+</html>
